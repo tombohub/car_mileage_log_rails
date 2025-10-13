@@ -1,3 +1,4 @@
+# ⚠️ **Note: This project is not finished. Validations are not working.**
 # Car Mileage Log
 
 A Ruby on Rails application for logging car mileage and job site visits.
