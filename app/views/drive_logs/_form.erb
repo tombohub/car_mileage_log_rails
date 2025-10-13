@@ -1,0 +1,28 @@
+<%= form_with model: drive_log do |form| %>
+    <% if drive_log.errors.any? %>
+        <div id="error_explanation">
+      <h2><%= pluralize(drive_log.errors.count, "error") %> prohibited this drive log from being saved:</h2>
+      <ul>
+        <% drive_log.errors.full_messages.each do |message| %>
+          <li><%= message %></li>
+        <% end %>
+      </ul>
+    </div>
+    <% end %>
+    <div>
+        <%= form.label :date %>
+        <%= form.date_field :date %>
+    </div>
+    <div>
+        <%= form.label :start_km %>
+        <%= form.number_field :start_km %>
+    </div>
+    <div>
+        <%= form.label :end_km %>
+        <%= form.number_field :end_km %>
+    </div>
+
+    <div>
+        <%= form.submit %>
+    </div>
+<% end %>

@@ -1,0 +1,7 @@
+<h1>Want to delete?</h1>
+
+<%= @drive_log.date %>
+
+<%= form_with url: drive_log_path(@drive_log), method: :delete do |form|%>
+    <%= submit_tag "Confirm delete" %>
+<% end %>

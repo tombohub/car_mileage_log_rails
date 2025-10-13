@@ -1,0 +1,11 @@
+<% content_for :title, "New job site" %>
+
+<h1>New job site</h1>
+
+<%= render "form", job_site: @job_site %>
+
+<br>
+
+<div>
+  <%= link_to "Back to job sites", job_sites_path %>
+</div>

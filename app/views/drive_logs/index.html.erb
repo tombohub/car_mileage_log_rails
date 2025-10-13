@@ -1,0 +1,10 @@
+<h1>Completed drive logs</h1>
+
+<%= link_to "new drive log", new_drive_log_path %>
+
+<% @drive_logs.each do |drive_log|%>
+    <li>
+        <%= link_to drive_log.date, drive_log %> -
+        <%= link_to "X", destroy_confirm_drive_log_path(drive_log) %>
+    </li>
+<% end %>
